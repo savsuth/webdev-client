@@ -68,12 +68,12 @@ export default function QuizTake() {
     </p>
   );
   return (
-    <div id="wd-quiz-take" className="max-w-3xl">
+    <div id="wd-quiz-take">
       <h3 id="wd-quiz-title" className="mb-3 text-2xl font-semibold">
         {quiz.title}
       </h3>
       {attempt && !retaking ? (
-        <>
+        <div className="max-w-3xl">
           <p id="wd-quiz-attempt-number" className="mb-1 text-neutral-600">
             Attempt {attempt.attempt} of {allowed}
           </p>
@@ -92,7 +92,7 @@ export default function QuizTake() {
             )}
           </div>
           <AttemptResult attempt={attempt} />
-        </>
+        </div>
       ) : blocked ? (
         reason
       ) : refusal?.codeRequired ? (

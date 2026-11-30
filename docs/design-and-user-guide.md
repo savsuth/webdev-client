@@ -225,6 +225,8 @@ When **One Question at a Time** is enabled, the quiz displays a single question 
 
 Students can navigate using the **Previous** and **Next** buttons, while the interface displays their current position (e.g., Question 2 of 3). The **Submit Quiz** button appears on the final question.
 
+A **Questions** list beside the quiz lets students jump directly to any question. The current question is highlighted, and answered questions show a checkmark.
+
 Student answers are maintained in the Zustand store, allowing them to navigate between questions without losing their responses.
 
 Unfinished attempts are not persisted. Leaving the quiz screen or reloading the page discards the current answers because nothing is saved until submission. If unanswered questions remain, the application asks students to confirm before submitting.
@@ -382,7 +384,7 @@ If an access code is required, enter the code provided by your instructor and se
 
 Answer each question displayed on the quiz screen.
 
-If the quiz is configured for one question at a time, use **Next** and **Previous** to navigate between questions. Previously entered answers are retained while navigating.
+If the quiz is configured for one question at a time, use **Next** and **Previous** to navigate between questions. Previously entered answers are retained while navigating. You can also select any question in the **Questions** list to jump to it directly.
 
 Select **Submit Quiz** when you have completed the assessment.
 

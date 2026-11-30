@@ -37,14 +37,20 @@ export default function QuizPreview() {
     setResult(await client.submitAttempt(qid, answers));
   };
   return (
-    <div id="wd-quiz-preview-screen" className="max-w-3xl">
+    <div id="wd-quiz-preview-screen">
       <h3 id="wd-quiz-title" className="mb-3 text-2xl font-semibold">
         {quiz.title}
       </h3>
-      <p id="wd-quiz-preview-note" className="mb-4 rounded border border-red-200 bg-red-50 p-2 text-red-700">
+      <p id="wd-quiz-preview-note" className="mb-4 max-w-3xl rounded border border-red-200 bg-red-50 p-2 text-red-700">
         This is a preview of the quiz. Your answers are graded but not saved.
       </p>
-      {result ? <AttemptResult attempt={result} /> : <QuizForm quiz={quiz} onSubmit={submit} />}
+      {result ? (
+        <div className="max-w-3xl">
+          <AttemptResult attempt={result} />
+        </div>
+      ) : (
+        <QuizForm quiz={quiz} onSubmit={submit} />
+      )}
       <Link
         id="wd-quiz-edit-questions"
         href={`${details}/editor?tab=questions`}
