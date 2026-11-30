@@ -1,10 +1,10 @@
 # Kambaz Quizzes: Design and User Guide
 
 **Aasav Suthar**  
-CS 5610, Section 1
+CS 5610, Section 2
 
-- **Client:** [webdev-client](https://github.com/savsuth/webdev-client) (`project` branch)
-- **Server:** [webdev-server](https://github.com/savsuth/webdev-server) (`project` branch)
+- **Client:** [webdev-client](https://github.com/savsuth/webdev-client/tree/project) (`project` branch)
+- **Server:** [webdev-server](https://github.com/savsuth/webdev-server/tree/project) (`project` branch)
 - **Live Application:** [Kambaz Quizzes](https://webdev-client-aasavsuthar-git-project-nphuric.vercel.app)
 
 ## 1. Project Goals

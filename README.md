@@ -4,7 +4,7 @@ Kambaz Quizzes is the CS 5610 final project, extending the Kambaz course applica
 
 Students can access published quizzes within their enrolled courses, complete assessments (one question at a time when the quiz is set that way), and review their results and most recent attempt after submission.
 
-This repository contains the client-side application, built with Next.js. The server-side application, developed using Node.js, Express, and MongoDB, is available at [webdev-server](https://github.com/savsuth/webdev-server). The project design and user documentation are available in [docs/design-and-user-guide.md](docs/design-and-user-guide.md).
+This repository contains the client-side application, built with Next.js. The server-side application, developed using Node.js, Express, and MongoDB, is available at [webdev-server](https://github.com/savsuth/webdev-server/tree/project). The project design and user documentation are available in [docs/design-and-user-guide.md](docs/design-and-user-guide.md).
 
 The project is maintained on the `project` branch. The application opens with a landing page displaying the author's information, course section, and links to both repositories.
 
@@ -124,5 +124,5 @@ Vercel builds the application using `npm run build`, with `NEXT_PUBLIC_HTTP_SERV
 ## Authors
 
 **Aasav Suthar**  
-CS 5610, Section 1  
+CS 5610, Section 2  
 Design and Implementation
