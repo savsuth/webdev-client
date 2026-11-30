@@ -6,7 +6,7 @@ Students can access published quizzes within their enrolled courses, complete as
 
 This repository contains the client-side application, built with Next.js. The server-side application, developed using Node.js, Express, and MongoDB, is available at [webdev-server](https://github.com/savsuth/webdev-server/tree/project). The project design and user documentation are available in [docs/design-and-user-guide.md](docs/design-and-user-guide.md).
 
-The project is maintained on the `project` branch. The application opens with a landing page displaying the author's information, course section, and links to both repositories.
+The project is maintained on the `project` branch. The application opens with a landing page that describes the project and shows the author, course section, and links to both repositories and the Design and User Guide.
 
 ## Getting Started
 
@@ -83,7 +83,7 @@ Navigate to an enrolled course and open **Quizzes** from the course menu.
 
 - Select a published quiz to view its details.
 - Click **Start** to begin the quiz.
-- Answer the questions and submit the completed attempt.
+- Answer the questions and submit the completed attempt. When the quiz shows one question at a time, use **Previous** and **Next** or the **Questions** list on the right to move between questions.
 - Review the resulting score and most recent attempt.
 
 For a complete walkthrough of both faculty and student workflows, refer to the [Design and User Guide](docs/design-and-user-guide.md).
@@ -99,7 +99,7 @@ The quiz-related components are located under `app/(kambaz)/courses/[cid]/quizze
 | `[qid]/editor/` | Quiz editor containing Details and Questions tabs and the three question editors |
 | `[qid]/preview/page.tsx` | Faculty quiz preview with grading but without storing the attempt |
 | `[qid]/take/page.tsx` | Quiz-taking interface, including availability restrictions, access codes, questions, and results |
-| `QuizForm.tsx`, `QuizQuestion.tsx`, `AttemptResult.tsx` | Quiz form, individual question display, and graded attempt results |
+| `QuizForm.tsx`, `QuizQuestion.tsx`, `AttemptResult.tsx` | Quiz form with one-question-at-a-time navigation and the Questions list, individual question display, and graded attempt results |
 | `store.ts` | Zustand store for managing answers during a quiz attempt |
 | `client.ts` | Type definitions and HTTP requests to the server |
 
